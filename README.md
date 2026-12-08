@@ -91,7 +91,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: Nguyễn Văn Ba
 - Mã học viên: 2A202603489
 - Lớp: L3 Track 1
-- Ngành đã chọn: Mobility / autonomous driving
+- Ngành đã chọn: Y tế / symptom checker / health assistant
 
 | Mục | File |
 |---|---|
