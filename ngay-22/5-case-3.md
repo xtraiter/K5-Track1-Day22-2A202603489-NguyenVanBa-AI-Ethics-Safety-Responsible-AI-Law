@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — Robotaxi Cruise kéo lê người đi bộ ở San Francisco và báo cáo thiếu cho cơ quan quản lý (2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC (công ty xe tự lái thuộc General Motors) · robotaxi không người lái [2][3] |
+| 2. Thời gian, địa điểm / bối cảnh | Tối 2/10/2023 · San Francisco, California, Mỹ · robotaxi chạy không có người lái trên đường phố theo giấy phép triển khai của bang California [1][2][3] |
+| 3. AI được dùng để làm gì | Hệ thống lái tự động điều khiển toàn bộ xe, không có tài xế dự phòng, kể cả quyết định xử lý sau va chạm [3] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra.** Một người đi bộ bị một xe do người lái đâm trước trên vạch sang đường ở giao lộ Market và Fifth, văng vào đường đi của robotaxi Cruise và bị robotaxi cán qua [2][3]. Sau đó xe Cruise "did not detect the pedestrian and dragged her more than 20 feet as it attempted to pull over to the side of the road" [3]. Báo cáo Cruise gửi NHTSA bỏ qua chi tiết kéo lê [3]. Ngày 24/10/2023, DMV California đình chỉ ngay giấy phép triển khai và chạy thử không người lái của Cruise, nêu căn cứ xe "not safe for the public's operation" và doanh nghiệp "misrepresented any information related to safety" [1]. Sau đó NHTSA phạt dân sự [2] và Bộ Tư pháp Mỹ phạt hình sự Cruise vì báo cáo sai [3] |
+| 5. Số liệu có nguồn | Khoảng **20 feet** (khoảng 6 m): quãng đường người đi bộ bị kéo lê tới lề đường, ở tốc độ khoảng **7 mph** (khoảng 11 km/h) [2]; [3] ghi "more than 20 feet" <br> **1,5 triệu USD**: tiền phạt dân sự theo consent order với NHTSA vì không báo cáo đầy đủ vụ va chạm, kèm kế hoạch khắc phục; thời hạn cơ bản **2 năm**, có thể gia hạn năm thứ 3 [2] <br> **500.000 USD**: tiền phạt hình sự trong thỏa thuận hoãn truy tố (deferred prosecution agreement), Cruise thừa nhận nộp báo cáo sai [3] <br> **75.000 USD**: khoản dàn xếp với Ủy ban Tiện ích Công cộng California (CPUC) [2][3] <br> Báo cáo nộp NHTSA **10 ngày** sau vụ việc vẫn bỏ qua chi tiết kéo lê [3] |
+| 6. Nguồn | [1] "DMV Statement on Cruise LLC Suspension" · California Department of Motor Vehicles · 24/10/2023 · https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/ <br> [2] "Cruise to pay $1.5M penalty in connection with San Francisco pedestrian accident, NHTSA says" · CBS News San Francisco (CBS/AP) · 30/9/2024 · https://www.cbsnews.com/sanfrancisco/news/nhtsa-robotaxi-cruise-pay-penalty-failing-report-san-francisco-crash-involving-pedestrian/ <br> [3] "Cruise admits to false report in 2023 dragging of San Francisco pedestrian" · CBS News San Francisco · 14/11/2024 · https://www.cbsnews.com/sanfrancisco/news/cruise-automation-admits-false-report-sf-pedestrian-dragging/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** DMV đình chỉ giấy phép không người lái của Cruise ngày 24/10/2023 với lý do an toàn và việc doanh nghiệp trình bày sai thông tin an toàn [1]; xe Cruise không phát hiện người đi bộ dưới xe và kéo lê người này khi cố tấp vào lề [3]; Cruise bị phạt 1,5 triệu USD [2] và 500.000 USD [3], thừa nhận báo cáo bỏ qua chi tiết kéo lê [3]. <br> **Nhận định của tôi:** hệ thống được dạy một quy tắc nghe hợp lý ("sau va chạm thì tấp vào lề cho an toàn giao thông") nhưng không có điều kiện chặn "chưa chắc không còn ai dưới gầm xe thì không được di chuyển". Ở xe không người lái, không có ai để chuyển quyền, nên guardrail phải mặc định dừng hẳn khi không chắc. Lỗi thứ hai là ở con người và quy trình: báo cáo thiếu cho cơ quan quản lý làm hỏng chính cơ chế giám sát bên ngoài. Đây là suy luận của tôi. <br> **Chưa có bằng chứng:** nguồn tôi đã đọc không công bố kiến trúc hệ thống, nên tôi không biết lỗi nằm ở cảm biến, ở model nhận diện hay ở luật xử lý sau va chạm; cũng không nêu chi tiết thương tích của nạn nhân. Tôi không đưa vào số xe bị thu hồi sau vụ này vì chưa mở được nguồn gốc của NHTSA (trang trả lỗi 403 khi tôi truy cập). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Vài giây **ngay sau va chạm**, khi hệ thống phải quyết định dừng tại chỗ hay tấp vào lề, trong khi có một người đang nằm dưới xe mà hệ thống không phát hiện [3] |
+| 2. Stakeholder bị ảnh hưởng | (1) Người đi bộ bị kéo lê (**không dùng** sản phẩm). (2) Người đi đường khác ở San Francisco và California, nơi xe Cruise chạy không người lái. (3) Hành khách robotaxi. (4) Cơ quan quản lý (DMV, NHTSA, CPUC) bị cung cấp thông tin thiếu. (5) Cruise và GM |
+| 3. Failure mode | **Không chuyển người (escalation failure):** sau va chạm là ca ngoại lệ nguy hiểm, đáng ra hệ thống phải dừng hẳn hoặc chờ người điều hành từ xa, nhưng vẫn tự xử lý bằng thao tác tấp lề và kéo lê người đi bộ [3]. <br> Ghi chú: việc báo cáo thiếu cho cơ quan quản lý [3] là lỗi quản trị của doanh nghiệp, không phải lỗi của AI, nên tôi không xếp vào 8 kiểu lỗi |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Safety system**, vì nguồn mô tả xe "attempted to pull over" sau va chạm [3], tức là thiếu quy tắc chặn di chuyển khi chưa xác nhận an toàn quanh xe; và **Model / nhận diện**, vì nguồn nói xe "did not detect the pedestrian" [3]. Nguồn không cho biết lớp nào bắt đầu trước |
+| 5. Harm xảy ra là gì? | Người đi bộ: bị kéo lê khoảng 20 feet (**đã xảy ra**) [2][3]; mức thương tích cụ thể không có trong nguồn tôi đã đọc. <br> Người đi đường khác: DMV xác định xe "not safe for the public's operation" (**nguy cơ**, DMV đình chỉ trước khi có vụ thứ hai) [1]. <br> Cơ quan quản lý: nhận báo cáo thiếu chi tiết kéo lê (**đã xảy ra**) [3]. <br> Cruise: mất giấy phép chạy không người lái ở California (**đã xảy ra**) [1], bị phạt 1,5 triệu USD, 500.000 USD và dàn xếp 75.000 USD (**đã xảy ra**) [2][3]. <br> Hành khách: mất dịch vụ do đình chỉ (**đã xảy ra**, suy ra từ [1]) |
+| 6. Harm lens | Injury (tổn hại thể chất) · Misinformation (báo cáo thiếu cho cơ quan quản lý) · Financial loss (tiền phạt, mất giấy phép) |
+| 7. Severity | **Cao.** Người đi bộ bị kéo lê "more than 20 feet" [3]; DMV coi đây là mức đủ để đình chỉ ngay vì xe "not safe for the public's operation" [1]. Tôi không chấm "Nghiêm trọng" vì nguồn không mô tả thương tích là tử vong hay vĩnh viễn |
+| 8. Scale | **1 người bị kéo lê trong 1 vụ** [2][3]. Phạm vi của biện pháp xử lý là toàn bộ hoạt động không người lái của Cruise tại California [1] |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity và Scale dẫn từ [1][2][3]. Probability và Frequency: ba nguồn chỉ nói về một vụ, không cho biết đội xe Cruise đã gặp bao nhiêu tình huống "người dưới gầm xe sau va chạm" hay đã chạy bao nhiêu dặm, nên không có mẫu số để tính xác suất hay tần suất |
