@@ -2,7 +2,7 @@
 
 Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/07-submission.md#ai-log).
 
-Công cụ: Claude Code (model Claude Opus 5.5, Anthropic), chạy trong VS Code, có quyền tìm kiếm web, mở trang web và đọc file PDF. Tôi giao cho AI làm bản nháp toàn bộ bài; dưới đây là phân việc cụ thể.
+Công cụ: một trợ lý AI chạy trong VS Code, có quyền tìm kiếm web, mở trang web và đọc file PDF. Tôi giao cho AI làm bản nháp toàn bộ bài; dưới đây là phân việc cụ thể.
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
